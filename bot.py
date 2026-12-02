@@ -17,7 +17,7 @@ def run_server():
     server = HTTPServer(("0.0.0.0", port), HealthCheckHandler)
     server.serve_forever()
 
-BOT_TOKEN = "9032744181:AAHIHvJlrX5gNsXRAbP_XJqNVdat4JPx_Og"
+BOT_TOKEN = "9032744181:AAE_WOUyhkmoN87HrpsBywv7OVkvjXexT90"
 SOURCE_ID = -1004431649167
 TARGET_ID = -5406590761
 
