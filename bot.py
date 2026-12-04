@@ -7,7 +7,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, ContextTypes, MessageHandler, filters
 
 # 최신 봇 토큰 입력 (필요시 Render Environment Variables의 BOT_TOKEN 사용 가능)
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "여기에_최신_봇_토큰_입력").strip()
+BOT_TOKEN = os.environ.get("9032744181:AAE-_7CgeYCc0GoIvXMROdp4qKJ3PlLC7JU").strip()
 
 # 초신성 트레이딩룸 채널 ID / 초신성 트룸대화방 그룹 ID
 SOURCE_ID = -1004431649167
